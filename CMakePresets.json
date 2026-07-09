@@ -159,6 +159,7 @@
             "name": "linux-arm64-vcpkg-static",
             "displayName": "Linux-ARM64-vcpkg-static",
             "description": "Ninja configure environment for linux arm64 (static linkage)",
+            "toolchainFile": "${sourceDir}/cmake/linux_arm64_toolchain.cmake",
             "inherits": "posix-base",
             "vendor": { "microsoft.com/VisualStudioSettings/CMake/1.0": { "intelliSenseMode": "linux-gcc-arm" } },
             "cacheVariables": {
