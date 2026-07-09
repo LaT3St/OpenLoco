@@ -156,6 +156,39 @@
             }
         },
         {
+            "name": "linux-arm64-vcpkg-static",
+            "displayName": "Linux-ARM64-vcpkg-static",
+            "description": "Ninja configure environment for linux arm64 (static linkage)",
+            "inherits": "posix-base",
+            "vendor": { "microsoft.com/VisualStudioSettings/CMake/1.0": { "intelliSenseMode": "linux-gcc-arm" } },
+            "cacheVariables": {
+                "OPENLOCO_USE_VCPKG": {
+                    "type": "BOOL",
+                    "value": true
+                },
+                "VCPKG_TARGET_TRIPLET": {
+                    "type": "STRING",
+                    "value": "arm64-linux"
+                },
+                "VCPKG_LIBRARY_LINKAGE": {
+                    "type": "STRING",
+                    "value": "static"
+                },
+                "CMAKE_FIND_ROOT_PATH_MODE_LIBRARY": {
+                    "type": "STRING",
+                    "value": "ONLY"
+                },
+                "CMAKE_FIND_ROOT_PATH_MODE_PACKAGE": {
+                    "type": "STRING",
+                    "value": "ONLY"
+                },
+                "DSDL_X11": {
+                    "type": "BOOL",
+                    "value": false
+                }
+            }
+        },
+        {
             "name": "macos-vcpkg-static",
             "displayName": "MacOS arm64 VCPKG static",
             "description": "Ninja configure environment for MacOS (static linkage)",
